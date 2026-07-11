@@ -1,12 +1,13 @@
 import { Text, View } from "react-native";
-import "../../global.css";
 
-export default function App() {
+import { supabase } from "@/lib/supabase";
+
+export default function Home() {
+  console.log(supabase);
+
   return (
-    <View className="flex-1 items-center justify-center bg-white">
-      <Text className="text-xl font-bold text-blue-500">
-        Welcome to Nativewind!
-      </Text>
+    <View className="flex-1 items-center justify-center">
+      <Text>FoodScan AI</Text>
     </View>
   );
 }
