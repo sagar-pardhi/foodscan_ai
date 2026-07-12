@@ -1,12 +1,15 @@
+import { useEffect } from "react";
 import { Text, View } from "react-native";
 
-import { supabase } from "@/lib/supabase";
+import { authService } from "@/services/auth.service";
 
 export default function Home() {
-  console.log(supabase);
+  useEffect(() => {
+    authService.getSession().then(console.log);
+  }, []);
 
   return (
-    <View className="flex-1 items-center justify-center">
+    <View className="flex-1 justify-center items-center">
       <Text>FoodScan AI</Text>
     </View>
   );
