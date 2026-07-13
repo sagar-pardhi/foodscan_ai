@@ -1,4 +1,4 @@
-import { authService } from "@/services/auth.service";
+import { authService } from "@/services/supabase/auth";
 import { RegisterFormData } from "../types/auth.types";
 
 export async function register(data: RegisterFormData) {

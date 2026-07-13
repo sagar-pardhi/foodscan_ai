@@ -1,6 +1,7 @@
-import { authService } from "@/services/auth.service";
-import { LoginFormData } from "../types/auth.types";
+import { signIn } from "@/services/supabase/auth";
 
-export async function login(data: LoginFormData) {
-  return authService.signIn(data);
+import type { LoginFormValues } from "../schemas/login.schema";
+
+export async function login(input: LoginFormValues) {
+  return signIn(input);
 }
