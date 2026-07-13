@@ -1,16 +1,25 @@
 import { useEffect } from "react";
 import { Text, View } from "react-native";
 
-import { authService } from "@/services/auth.service";
+import { Button } from "@/components/ui/button";
+import { getSession } from "@/services/supabase/auth";
 
 export default function Home() {
   useEffect(() => {
-    authService.getSession().then(console.log);
+    async function getData() {
+      await getSession().then(console.log);
+    }
+
+    getData();
   }, []);
 
   return (
     <View className="flex-1 justify-center items-center">
       <Text>FoodScan AI</Text>
+
+      <Button>
+        <Text>Click Me!</Text>
+      </Button>
     </View>
   );
 }

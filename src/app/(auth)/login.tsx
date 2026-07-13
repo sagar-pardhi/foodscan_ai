@@ -1,9 +1,5 @@
-import { Text, View } from "react-native";
+import { LoginForm } from "@/features/auth/components/login-form";
 
 export default function LoginScreen() {
-  return (
-    <View>
-      <Text>LoginScreen</Text>
-    </View>
-  );
+  return <LoginForm />;
 }
