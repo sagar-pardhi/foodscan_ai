@@ -41,6 +41,10 @@ export function LoginForm() {
 
   return (
     <View className="flex-1 justify-center px-6">
+      <Text className="text-4xl font-bold">🥗 FoodScan AI</Text>
+      {/* <Text className="text-2xl font-bold">
+        Know what's really in your food.
+      </Text> */}
       <Text className="text-4xl font-bold">Welcome Back</Text>
 
       <Text className="mt-2 text-muted-foreground">Sign in to continue</Text>

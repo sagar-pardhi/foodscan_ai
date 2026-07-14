@@ -18,7 +18,7 @@ export default function Home() {
       <Text>FoodScan AI</Text>
 
       <Button>
-        <Text>Click Me!</Text>
+        <Text className="text-white">Click Me!</Text>
       </Button>
     </View>
   );
