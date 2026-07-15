@@ -1,10 +1,10 @@
+import { AuthLayout } from "@/components/layout/auth-layout";
 import { LoginForm } from "@/features/auth/components/login-form";
-import { SafeAreaView } from "react-native-safe-area-context";
 
 export default function LoginScreen() {
   return (
-    <SafeAreaView className="flex-1 bg-background">
+    <AuthLayout>
       <LoginForm />
-    </SafeAreaView>
+    </AuthLayout>
   );
 }
